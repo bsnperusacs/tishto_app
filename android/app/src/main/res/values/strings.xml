@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">TishtoApp</string>
+
+    <!-- Facebook -->
+    <string name="facebook_app_id">1874963783376014</string>
+    <string name="fb_login_protocol_scheme">fb1874963783376014</string>
+</resources>

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "468794378328",
+    "project_id": "tishtoapp",
+    "storage_bucket": "tishtoapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468794378328:android:f1ee88997692b23ee9222d",
+        "android_client_info": {
+          "package_name": "com.bsnperu.tishto_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "468794378328-idrpv6009c3lmdpmd580645jra82ehec.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bsnperu.tishto_app",
+            "certificate_hash": "3760ec636a60a550640e62edfb6a8216555510b9"
+          }
+        },
+        {
+          "client_id": "468794378328-attflesgkpva1b2tdu4th8qkpegj5nfl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3W2cr7bLToEtNshGWVYVbnZ9pBtft5_0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "468794378328-attflesgkpva1b2tdu4th8qkpegj5nfl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
